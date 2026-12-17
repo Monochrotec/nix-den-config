@@ -2,8 +2,9 @@
   flake.nixosConfigurations.laptop = inputs.nixpkgs.lib.nixosSystem {
     modules = with self.nixosModules; [
       bootloader
+      desktopPackages
+      fish
       networking
-      system
       users
     ];
   };

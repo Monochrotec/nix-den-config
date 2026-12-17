@@ -1,5 +1,5 @@
 { ... }: {
-  flake.nixosModules.system = { pkgs, ... }: {
+  flake.nixosModules.desktopPackages = { pkgs, ... }: {
     environment.systemPackages = with pkgs; [
       helix
     ];
