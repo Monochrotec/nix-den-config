@@ -3,7 +3,7 @@
     modules = with self.nixosModules; [
       bootloader
       desktopPackages
-      fish
+      disableNvidia
       networking
       users
     ];
